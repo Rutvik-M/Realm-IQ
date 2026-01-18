@@ -1,0 +1,53 @@
+/* Filename: src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* * 🎨 THEME DEFINITIONS
+ * Define CSS variables for each theme. The ThemeProvider will toggle the class on the <html> element.
+ * Tailwind is configured in tailwind.config.js to use these variables.
+*/
+
+:root, .dark {
+  --color-background: 15 23 42; /* slate-900 */
+  --color-surface: 30 41 59;   /* slate-800 */
+  --color-primary: 37 99 235;  /* blue-600 */
+  --color-accent: 139 92 246;  /* violet-500 */
+  --color-text-base: 248 250 252; /* slate-50 */
+  --color-text-muted: 148 163 184; /* slate-400 */
+}
+
+.descent {
+  --color-background: 241 245 249; /* slate-100 */
+  --color-surface: 255 255 255;   /* white */
+  --color-primary: 37 99 235;  /* blue-600 */
+  --color-accent: 29 78 216;   /* blue-700 */
+  --color-text-base: 30 41 59;    /* slate-800 */
+  --color-text-muted: 71 85 105;     /* slate-600 */
+}
+
+/* A more dynamic theme with an animated gradient background */
+.colorful {
+  --color-background: 17 24 39; /* gray-900 */
+  --color-surface: 31 41 55;   /* gray-800 */
+  --color-primary: 234 179 8;  /* yellow-400 */
+  --color-accent: 236 72 153;  /* pink-500 */
+  --color-text-base: 243 244 246; /* gray-100 */
+  --color-text-muted: 156 163 175; /* gray-400 */
+}
+
+body {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-text-base));
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Optional: Add a subtle animated aurora effect for the colorful theme */
+.colorful body {
+  position: relative;
+  background-image: radial-gradient(
+      ellipse 80% 80% at 50% -20%,
+      rgba(120, 119, 198, 0.3),
+      rgba(255, 255, 255, 0)
+    );
+}

@@ -1,0 +1,24 @@
+# --- Block ALL node_modules everywhere ---
+node_modules/
+**/node_modules/
+
+# --- Python Backend ---
+venv/
+backend/venv/
+backend/__pycache__/
+backend/.env
+*.pyc
+
+# --- React Frontend ---
+frontend/dist/
+frontend/.env
+
+# --- System & Keys ---
+.DS_Store
+Thumbs.db
+keys_guide.txt
+*.json
+!package.json
+!package-lock.json
+!frontend/package.json
+!frontend/package-lock.json

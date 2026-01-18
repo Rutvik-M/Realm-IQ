@@ -1,0 +1,59 @@
+# Welcome to Realm IQ - Quick Start Guide
+
+## 1. How to Set Up Your Admin Account (First Step)
+
+The application is designed to automatically make the **very first person** who signs up the main administrator.
+
+1.  **Start with an empty database.**
+2.  Go to the application's "Sign Up" page.
+3.  Register your account using your primary email .
+4.  Verify your account using the one-time password (OTP) sent to your email.
+5.  Log in. You will now have full **Admin** privileges.
+
+## 2. Understanding the User Roles
+
+Your application has three roles:
+* **Admin:** This is you (and anyone you promote). Admins can see and do everything. They can manage users, view analytics, and assign tasks or fees to anyone.
+* **Staff (Teacher):** These are your team members. They can be assigned tasks by an Admin, and they can also assign tasks to Students.
+* **Student:** This is the default role for any new user. They can only see the tasks and fees assigned directly to them.
+
+## 3. How to Add Your Users (Staff & Students)
+
+**Important:** A user can *never* choose their role. They are created as Students and *must* be promoted by an Admin.
+
+### To Add a Student:
+1.  Have the student go to the "Sign Up" page and register normally.
+2.  **That's it.** They will automatically be a "Student" and can log in.
+
+### To Add a Staff Member (Teacher):
+This is a two-step process that only you, the Admin, can do.
+
+1.  **Step 1:** Have the staff member sign up normally (just like a student).
+2.  **Step 2:** Log in to your **Admin** account and go to the **"Manage Staff"** page.
+3.  Find the new user's name in the list (their role will say "student").
+4.  Click the **"Edit"** button for that user.
+5.  In the pop-up window, change their **Role** from "student" to **"staff"**.
+6.  Click **"Update User"**.
+
+The next time that user logs in, they will have the Staff (Teacher) dashboard.
+
+## 4. The Main Workflows
+
+* **Admins:**
+    * Use the **Dashboard** to assign tasks to Staff or Students.
+    * Use the **Dashboard** to schedule meetings.
+    * Use the **Dashboard** to create fee requests for students.
+    * Go to **"Manage Tasks"** to review, edit, and delete any task in the system.
+    * Go to **"Analytics"** to see team performance.
+    * Go to **"Manage Fees"** to see a report of which students have paid.
+
+* **Staff (Teachers):**
+    * Use the **Dashboard** to assign new tasks to Students.
+    * Go to **"Manage Student Tasks"** (in the header) to view student files, have discussions, and mark student tasks as "Completed."
+    * View tasks assigned *to them* by an Admin on their "My Admin Tasks" list.
+
+* **Students:**
+    * Log in to their **Dashboard** to see their list of assigned tasks.
+    * Click a task to upload files and talk to their Staff member or Admin.
+    * Go to **"My Meetings"** to see their schedule.
+    * Go to **"My Fees"** to see and pay for pending fees.
